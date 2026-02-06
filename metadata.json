@@ -1,0 +1,8 @@
+
+{
+  "name": "Merch Photo Studio",
+  "description": "A specialized AI image editor designed to clean up product photos by removing tinted backgrounds and refining shadows for a professional studio look.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
